@@ -1,0 +1,142 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.2rem 3rem;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  font-family: 'Poppins', sans-serif;
+}
+
+.logo img {
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2.5rem;
+  align-items: center;
+  flex: 1;
+  justify-content: flex-end;
+  margin-right: 2rem;
+}
+
+.nav-links li {
+  cursor: pointer;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333333;
+  font-size: 1rem;
+  font-weight: 400;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #2D4B87;
+}
+
+/* Navbar Stats */
+.navbar-stats {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-right: 2rem;
+}
+
+.stat-card {
+  background: linear-gradient(135deg, #4B6BA8, #2D4B87);
+  color: #ffffff;
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(45, 75, 135, 0.2);
+  min-width: 180px;
+  text-decoration: none;
+  display: block;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(45, 75, 135, 0.35);
+}
+
+.stat-card h3 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 0.3rem 0;
+  color: #ffffff;
+}
+
+.stat-card .stat-label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0 0 0.2rem 0;
+  color: #ffffff;
+  opacity: 0.95;
+}
+
+.stat-card .stat-sublabel {
+  font-size: 0.75rem;
+  margin: 0;
+  color: #ffffff;
+  opacity: 0.85;
+}
+
+.btn-register {
+  background-color: #2D4B87;
+  color: #ffffff;
+  border: none;
+  padding: 0.65rem 1.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 12px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  font-family: 'Poppins', sans-serif;
+}
+
+.btn-register:hover {
+  background-color: #1e3561;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(45, 75, 135, 0.3);
+}
+
+@media (max-width: 1200px) {
+  .navbar-stats {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 1rem 1.5rem;
+  }
+
+  .nav-links {
+    gap: 1.5rem;
+    margin-right: 1rem;
+  }
+
+  .nav-links a {
+    font-size: 0.9rem;
+  }
+
+  .hide-mobile {
+    display: none;
+  }
+
+  .btn-register {
+    padding: 0.55rem 1.3rem;
+    font-size: 0.9rem;
+  }
+}
