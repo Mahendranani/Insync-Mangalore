@@ -1,0 +1,33 @@
+/* Make the entire background dark */
+body {
+  background-color: #ffffff;
+  color: #f5f5f5;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Apply dark theme for the main app container */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #121212;
+}
+
+/* Optional: smooth transition for dark/light theme */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+s
+/* Example styling for Home section */
+.home {
+  flex: 1;
+  padding: 2rem;
+  /* background-color: #fffefe; */
+  /* color: #e0e0e0; */
+}
+html {
+  scroll-behavior: smooth;
+}
+
