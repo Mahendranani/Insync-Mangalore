@@ -16,14 +16,14 @@ const AgendaSection = () => {
 
   const agendaItems = [
     { tag: 'Registration', title: 'Open for Registrations', description: 'Hi Tea + Registration', time: '4:00 - 4:30 pm' },
-    { tag: 'Opening Note', title: 'Opening Note', description: 'Future of Employability, Bridging Academia & Industry', time: '4:30 - 5:00 pm' },
-    { tag: 'Q/A', title: 'Q/A', description: 'Q/A Session', time: '5:00 - 5:10 pm' },
-    { tag: 'Panel Discussion', title: 'Panel Discussion', description: 'Aligning Campus Skills with Industry Demands', time: '5:10 - 5:40 pm' },
-    { tag: 'Open Discussion', title: 'Open Discussion', description: '', time: '5:40 - 6:00 pm' },
-    { tag: 'Organizers KeyNote', title: 'Organizers KeyNote', description: 'Demo of In-Pulse', time: '6:00 - 6:30 pm' },
-    { tag: 'About Partners', title: 'About Partners', description: '', time: '6:30 - 6:45 pm' },
-    { tag: 'Closing Remarks', title: 'Closing Remarks', description: '', time: '6:45 - 7:00 PM' },
-    { tag: 'Networking', title: 'Networking + Snacks', description: 'Meet, Collaborate, Impact', time: '7:00 - 7:30 pm' }
+    { tag: 'Opening  Key Note', title: 'Opening  Key Note',  time: '4:30 - 5:00 pm' },
+   /* { tag: 'Q/A', title: 'Q/A', description: 'Q/A Session', time: '5:00 - 5:10 pm' },*/
+    { tag: 'Open Discussion', title: 'Open Discussion',  time: '5:00 - 5:30 pm' },
+    { tag: 'Panel Discussion', title: 'Panel Discussion', time: '5:30 - 6:00 pm' },
+   /* { tag: 'Organizers KeyNote', title: 'Organizers KeyNote', description: 'Demo of In-Pulse', time: '6:00 - 6:30 pm' },*/
+    { tag: 'About Partners', title: 'About Partners', time: '6:00 - 6:15 pm' },
+    { tag: 'Closing Remarks', title: 'Closing Remarks', time: '6:15 - 6:30 PM' },
+    { tag: 'Networking', title: 'Networking + Snacks', time: '6:30 - 7:00 pm' }
   ];
 
   const visibleItems = showAll ? agendaItems : agendaItems.slice(0, 3);
@@ -111,9 +111,9 @@ const Home = () => {
     if (statsInView) {
       const timer1 = setInterval(() => {
         setInstitutionsCount((prev) => {
-          if (prev >= 50) {
+          if (prev >= 42) {
             clearInterval(timer1);
-            return 50;
+            return 42;
           }
           return prev + 1;
         });
@@ -121,9 +121,9 @@ const Home = () => {
 
       const timer2 = setInterval(() => {
         setCorporateCount((prev) => {
-          if (prev >= 30) {
+          if (prev >= 50) {
             clearInterval(timer2);
-            return 30;
+            return 50;
           }
           return prev + 1;
         });
@@ -141,9 +141,9 @@ const Home = () => {
 
       const timer4 = setInterval(() => {
         setParticipantsCount((prev) => {
-          if (prev >= 80) {
+          if (prev >= 180) {
             clearInterval(timer4);
-            return 80;
+            return 180;
           }
           return prev + 1;
         });
@@ -303,7 +303,7 @@ const Home = () => {
         {/* Card 2 - Shape the Future */}
         <div className="why-miss-card">
           <div className="card-image">
-            <img src="/shape1.jpg" alt="Shape the Future" />
+            <img src="/buildd.webp" alt="Shape the Future" />
           </div>
           <div className="card-overlay">
             <h3>Shape the Future</h3>
@@ -331,7 +331,7 @@ const Home = () => {
         {/* Card 4 - Access Opportunities */}
         <div className="why-miss-card">
           <div className="card-image">
-            <img src="/access.png" alt="Access Opportunities" />
+            <img src="/acces.webp" alt="Access Opportunities" />
           </div>
           <div className="card-overlay">
             <h3>Access Opportunities</h3>
@@ -702,8 +702,8 @@ const Home = () => {
                   whileHover={{ scale: 1.05 }}
                   viewport={{ once: true }}
                 >
-                  <a href="https://www.sahyadri.edu.in/" target="_blank" rel="noopener noreferrer">
-                    <img src="logosa.svg" alt="Sahyadri College" />
+                   <a href="https://vtu.ac.in/" target="_blank" rel="noopener noreferrer">
+                    <img src="vtu.png" alt="VTU Belagavi" />
                   </a>
                   
                 </motion.div>
@@ -716,9 +716,9 @@ const Home = () => {
                   whileHover={{ scale: 1.05 }}
                   viewport={{ once: true }}
                 >
-                  <a href="https://vtu.ac.in/" target="_blank" rel="noopener noreferrer">
-                    <img src="vtu.png" alt="VTU Belagavi" />
-                  </a>
+                  <a href="https://www.sahyadri.edu.in/" target="_blank" rel="noopener noreferrer">
+                    <img src="logosa.svg" alt="Sahyadri College" />
+                  </a> 
                  
                 </motion.div>
               </div>

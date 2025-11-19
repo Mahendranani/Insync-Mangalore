@@ -833,6 +833,17 @@ body {
   padding: 0 2rem;
 }
 
+@media (min-width: 769px) {
+  .why-miss-scroll-wrapper {
+    display: flex;
+    justify-content: center;
+  }
+
+  .why-miss-scroll-track {
+    margin: 0 auto;
+  }
+}
+
 /* Arrow buttons */
 .scroll-arrow {
   position: absolute;
@@ -1713,7 +1724,8 @@ body {
   font-family: "Poppins", sans-serif;
   color: #111;
   text-align: center;
-  display: flex;
+  /*display: flex;*/
+  display: none;
   flex-direction: column;
   justify-content: center;
   width: 100%;
@@ -2170,6 +2182,34 @@ body {
   filter: brightness(1) grayscale(0);
   transition: all 0.3s ease;
   display: block;
+}
+
+/* Desktop / tablet enhancements for Partners section */
+@media (min-width: 769px) {
+  .partners-title {
+    font-size: 3.8rem;
+  }
+
+  .partner-category-heading {
+    font-size: 0.95rem;
+    letter-spacing: 1.5px;
+  }
+
+  .partner-item img {
+    width: 240px;
+    max-height: 140px;
+  }
+
+  /* Make second partners row (Industrial + Institution) stack vertically for 3 total rows */
+  .partners-container .partner-row:nth-child(2) {
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+  }
+
+  .partners-container .partner-row:nth-child(2) .partner-category-section {
+    max-width: 620px;
+  }
 }
 
 .partner-item:hover img {
